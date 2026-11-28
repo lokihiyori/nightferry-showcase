@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nightferry · 夜渡客栈</title>
+<meta name="description" content="Nightferry: an isometric 2.5D action-adventure in Godot. Run an inn on a ship crossing a fog-bound sea, land on cursed islands, bring the lost aboard.">
+<meta property="og:title" content="Nightferry · 夜渡客栈">
+<meta property="og:description" content="An isometric 2.5D action-adventure in Godot. Two chapters playable. In development.">
+<meta property="og:image" content="media/ferry.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@400;500&family=Noto+Serif+SC:wght@600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --ink: #0d1219;
+  --ink-2: #141b25;
+  --line: #263142;
+  --paper: #e9e1d0;
+  --muted: #9aa3ae;
+  --lamp: #e8b45c;
+  --ember: #c4472f;
+}
+* { box-sizing: border-box; }
+html { background: var(--ink); }
+body {
+  margin: 0;
+  background: var(--ink);
+  color: var(--paper);
+  font: 400 16px/1.65 Inter, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+.wrap { max-width: 1080px; margin: 0 auto; padding: 0 16px; }
+header { padding: 56px 0 28px; }
+.kicker { color: var(--lamp); font-size: 13px; letter-spacing: .16em; text-transform: uppercase; margin: 0 0 14px; }
+h1 {
+  margin: 0;
+  font: 600 clamp(44px, 8vw, 84px)/1 "Cormorant Garamond", Georgia, serif;
+  letter-spacing: .04em;
+}
+h1 .zh { font-family: "Noto Serif SC", serif; font-size: .46em; letter-spacing: .2em; color: var(--lamp); margin-left: .5em; vertical-align: .35em; }
+.lede { max-width: 640px; margin: 18px 0 0; font-size: 18px; color: #cfc7b6; }
+.video {
+  position: relative;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  overflow: hidden;
+  background: #000;
+  box-shadow: 0 30px 80px -30px rgba(0,0,0,.8);
+}
+.video video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #000; }
+.cap { color: var(--muted); font-size: 13px; margin: 10px 2px 0; }
+.facts {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  margin: 48px 0;
+}
+.facts div { padding: 18px 16px; border-left: 1px solid var(--line); }
+.facts div:first-child { border-left: 0; padding-left: 0; }
+.facts dt { color: var(--muted); font-size: 12px; letter-spacing: .12em; text-transform: uppercase; }
+.facts dd { margin: 4px 0 0; font-weight: 500; }
+h2 {
+  font: 600 32px/1.15 "Cormorant Garamond", Georgia, serif;
+  margin: 0 0 14px;
+  letter-spacing: .02em;
+}
+section { margin: 0 0 64px; }
+.cols { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+p { margin: 0 0 14px; color: #d6cfbf; }
+ul { margin: 0; padding-left: 18px; color: #d6cfbf; }
+li { margin: 0 0 8px; }
+li::marker { color: var(--lamp); }
+.shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.shots figure { margin: 0; }
+.shots img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 4px; border: 1px solid var(--line); }
+.shots figcaption { color: var(--muted); font-size: 13px; margin-top: 6px; }
+.shots .wide { grid-column: span 2; }
+.note {
+  border-left: 2px solid var(--lamp);
+  padding: 4px 0 4px 16px;
+  color: var(--muted);
+  font-size: 14px;
+}
+footer { border-top: 1px solid var(--line); padding: 24px 0 48px; color: var(--muted); font-size: 13px; }
+@media (max-width: 760px) {
+  header { padding-top: 36px; }
+  .facts { grid-template-columns: 1fr 1fr; }
+  .facts div:nth-child(3) { border-left: 0; padding-left: 0; }
+  .facts div:nth-child(n+3) { border-top: 1px solid var(--line); }
+  .cols { grid-template-columns: 1fr; gap: 8px; }
+  .shots { grid-template-columns: 1fr 1fr; }
+  .shots .wide { grid-column: span 2; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <p class="kicker">Game in development · Godot</p>
+    <h1>Nightferry<span class="zh">夜渡客栈</span></h1>
+    <p class="lede">You keep an inn on a ship that crosses a fog-bound sea. You land on cursed islands, fight what haunts them, and bring the stranded dead aboard. Each guest you take in changes how you fight.</p>
+  </header>
+
+  <div class="video">
+    <video controls playsinline preload="metadata" poster="media/poster.jpg">
+      <source src="media/nightferry-reel.mp4" type="video/mp4">
+    </video>
+  </div>
+  <p class="cap">Reel, 1:37. Real engine footage of chapters one and two: story scenes, exploration, combat and both bosses.</p>
+
+  <dl class="facts">
+    <div><dt>Genre</dt><dd>Isometric 2.5D action-adventure</dd></div>
+    <div><dt>Engine</dt><dd>Godot 4.7 · GDScript</dd></div>
+    <div><dt>Content</dt><dd>Two chapters, start to finish</dd></div>
+    <div><dt>Status</dt><dd>In development · Windows build</dd></div>
+  </dl>
+
+  <section class="cols">
+    <div>
+      <h2>The game</h2>
+      <p>Chapter one, <em>Sunken Bell Isle</em>, and chapter two, <em>The Port of Burned Names</em>, can each be played from the opening to the ending. Each has its own map, enemies, boss, story and music.</p>
+      <p>Between voyages you return to the inn. You spend what you earned, fix up rooms, and choose the next island on the sea chart.</p>
+    </div>
+    <div>
+      <h2>What's in it</h2>
+      <ul>
+        <li>Combat with lock-on, light and heavy attacks, dodge and parry, and finishers on staggered enemies</li>
+        <li>Abilities that come from the guests you rescue, such as a bell that stuns or a paper boat that lures</li>
+        <li>Bosses that fight in two phases and use rules the level has already taught you</li>
+        <li>Hand-painted maps and characters in a single ink-and-lamplight style</li>
+        <li>Animated, layered story illustrations, and close-ups of the clues</li>
+        <li>Saves, settings, and a playtest log that times each part of a run</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Screens</h2>
+    <div class="shots">
+      <figure class="wide"><img src="media/ferry.jpg" alt="The inn ship at night on a sea of floating lanterns" loading="lazy"><figcaption>Title: the inn ship</figcaption></figure>
+      <figure><img src="media/memory.jpg" alt="Story illustration: the lighthouse keeper and a child at the great lamp" loading="lazy"><figcaption>Story illustration, chapter one</figcaption></figure>
+      <figure><img src="media/dock.jpg" alt="Isometric fight on a rainy dock" loading="lazy"><figcaption>Dock fight, chapter two</figcaption></figure>
+      <figure><img src="media/fog.jpg" alt="Fighting in a fog-filled alley" loading="lazy"><figcaption>Fog alley</figcaption></figure>
+      <figure><img src="media/boss.jpg" alt="Boss fight on a tower top" loading="lazy"><figcaption>Boss: the Tower Warden</figcaption></figure>
+    </div>
+  </section>
+
+  <section>
+    <h2>How it's made</h2>
+    <p>The game is built end to end with AI coding and image tools, directed by me. The code is GDScript in Godot. Characters are modelled, rigged and animated by Python scripts in Blender. Maps, textures and story art are painted with an image model under one written art direction. The music and sound are synthesised by script. Because every asset comes from a script or a written prompt, any of them can be rebuilt.</p>
+    <p class="note">All footage and screenshots come from the real engine. The video was recorded by a scripted demo bot: it skips some walking and gets help in long fights, so it is not a human playthrough and says nothing about difficulty.</p>
+  </section>
+
+  <footer>Nightferry · 夜渡客栈 · © 2026 · Work in progress</footer>
+</div>
+</body>
+</html>
